@@ -1,0 +1,1 @@
+insert into('principal', 'rate','time') values(10000, 2.45, 48);
